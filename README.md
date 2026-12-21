@@ -44,12 +44,12 @@ All four pages share [`styles.css`](styles.css).
 
 | Color | Hex | Used for |
 | --- | --- | --- |
-| Evergreen | `#0D3B33` | Text, page title bands, and footer |
-| Mint | `#26DAAC` | Buttons, current page, impact band, and card borders |
-| Pale mint | `#E9F9F4` | Alternating section backgrounds |
-| White | `#FFFFFF` | Page and card backgrounds |
+| Plum | `#16060B` | Text, tagline strip, and footer |
+| Raspberry | `#D01F4C` | Page title bands, card borders, and link underlines |
+| Mint | `#26DAAC` | Buttons, current page, and section bands, matching the logo |
+| Blush | `#FFF0F1` | Page and card backgrounds, and text on dark colors |
 
-- **Fonts:** Poppins for headings and Source Sans 3 for body text
+- **Fonts:** Shrikhand for headings and Source Sans 3 for body text
 - **Layout:** mobile-first Flexbox, with media queries at 640 pixels (40rem) and 960 pixels (60rem)
 
 ## Media

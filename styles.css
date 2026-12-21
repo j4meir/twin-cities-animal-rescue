@@ -12,14 +12,14 @@
 
 /* 1. Design system ---------------------------------------- */
 :root {
-  /* Four colors, led by the mint green in the rescue's logo */
-  --evergreen: #0d3b33; /* text, dark bands, borders */
-  --mint: #26daac;      /* buttons, highlights, accents */
-  --pale-mint: #e9f9f4; /* soft section backgrounds */
-  --white: #ffffff;     /* page and card backgrounds */
+  /* Four colors: warm opposites of the logo's green, plus its mint */
+  --plum: #16060b;      /* text, footer, input borders */
+  --raspberry: #d01f4c; /* title bands, card borders, underlines */
+  --mint: #26daac;      /* logo color: buttons, current page, bands */
+  --blush: #fff0f1;     /* page and card backgrounds, text on dark */
 
   /* Two font families */
-  --font-heading: "Poppins", Arial, sans-serif;
+  --font-heading: "Shrikhand", Georgia, serif;
   --font-body: "Source Sans 3", Arial, sans-serif;
 
   /* One spacing scale */
@@ -43,8 +43,8 @@
 
 body {
   margin: 0;
-  background-color: var(--white);
-  color: var(--evergreen);
+  background-color: var(--blush);
+  color: var(--plum);
   font-family: var(--font-body);
   font-size: 1.125rem;
   line-height: 1.6;
@@ -56,8 +56,9 @@ h3,
 legend,
 dt {
   font-family: var(--font-heading);
-  font-weight: 600;
+  font-weight: 400; /* Shrikhand has one weight, which is already bold */
   line-height: 1.25;
+  letter-spacing: 0.01em;
 }
 
 h1 {
@@ -140,14 +141,16 @@ video {
   max-width: none;
   margin: 0;
   padding: var(--space-xs) var(--gutter);
-  background-color: var(--evergreen);
-  color: var(--white);
+  background-color: var(--plum);
+  color: var(--blush);
   font-size: 1rem;
   text-align: center;
 }
 
 .logo img {
   width: 8.5rem;
+  border-radius: 0;
+  mix-blend-mode: multiply; /* blends the logo's white background into the page */
 }
 
 .site-nav {
@@ -172,8 +175,9 @@ video {
 .site-nav a {
   display: block;
   padding: 0.625rem var(--space-sm);
+  border: 2px solid var(--raspberry);
   border-radius: var(--radius);
-  background-color: var(--pale-mint);
+  background-color: var(--blush);
   font-weight: 600;
   line-height: 1.4;
   text-align: center;
@@ -185,14 +189,15 @@ video {
 }
 
 .site-nav a[aria-current="page"] {
+  border-color: var(--mint);
   background-color: var(--mint);
 }
 
 /* 4. Links and buttons ------------------------------------ */
 a {
-  color: var(--evergreen);
+  color: var(--plum);
   font-weight: 600;
-  text-decoration-color: var(--mint);
+  text-decoration-color: var(--raspberry);
   text-decoration-thickness: 0.15em;
   text-underline-offset: 0.2em;
 }
@@ -207,18 +212,18 @@ input:focus-visible,
 select:focus-visible,
 textarea:focus-visible,
 video:focus-visible {
-  outline: 3px solid var(--evergreen);
+  outline: 3px solid var(--plum);
   outline-offset: 3px;
 }
 
 .button {
   display: inline-block;
   padding: 0.75rem 1.5rem;
-  border: 2px solid var(--mint);
+  border: 2px solid var(--plum);
   border-radius: var(--radius);
   background-color: var(--mint);
-  color: var(--evergreen);
-  font-family: var(--font-heading);
+  color: var(--plum);
+  font-family: var(--font-body);
   font-size: 1rem;
   font-weight: 600;
   line-height: 1.5;
@@ -228,13 +233,13 @@ video:focus-visible {
 }
 
 .button:hover {
-  border-color: var(--evergreen);
   text-decoration: underline;
 }
 
 .button-outline {
+  border-color: var(--blush);
   background-color: transparent;
-  color: var(--white);
+  color: var(--blush);
 }
 
 .button-row {
@@ -261,12 +266,11 @@ main > section,
   display: flex;
   flex-direction: column;
   gap: var(--space-lg);
-  background-color: var(--evergreen);
-  color: var(--white);
+  background-color: var(--raspberry);
+  color: var(--blush);
 }
 
 .hero h2 {
-  color: var(--mint);
   font-size: 1.25rem;
 }
 
@@ -276,12 +280,12 @@ main > section,
 
 .hero a:focus-visible,
 .site-footer a:focus-visible {
-  outline-color: var(--white);
+  outline-color: var(--blush);
 }
 
 .page-title {
-  background-color: var(--evergreen);
-  color: var(--white);
+  background-color: var(--raspberry);
+  color: var(--blush);
 }
 
 .page-title h1,
@@ -297,8 +301,18 @@ main > section,
   background-color: var(--mint);
 }
 
-.band-pale {
-  background-color: var(--pale-mint);
+.band-raspberry {
+  background-color: var(--raspberry);
+  color: var(--blush);
+}
+
+.band-raspberry > p a {
+  color: var(--blush);
+  text-decoration-color: var(--mint);
+}
+
+.band-raspberry a:focus-visible {
+  outline-color: var(--mint);
 }
 
 /* Two blocks that stack on phones and sit side by side later */
@@ -316,7 +330,7 @@ main > section,
 .split video {
   width: 100%;
   aspect-ratio: 1920 / 1012; /* matches the video file */
-  background-color: var(--evergreen);
+  background-color: var(--plum);
 }
 
 .media {
@@ -347,9 +361,16 @@ main > section,
 .card {
   flex: 1 1 100%;
   padding: var(--space-md);
-  border: 2px solid var(--mint);
+  border: 2px solid var(--raspberry);
   border-radius: var(--radius);
-  background-color: var(--white);
+  background-color: var(--blush);
+  color: var(--plum);
+}
+
+/* Cards on a colored band need no outline */
+.band-mint .card,
+.band-raspberry .card {
+  border-color: var(--blush);
 }
 
 .card > :last-child {
@@ -366,7 +387,7 @@ main > section,
   margin: 0;
   padding: var(--space-sm) var(--space-md);
   border-radius: var(--radius);
-  background-color: var(--white);
+  background-color: var(--blush);
   line-height: 1.4;
 }
 
@@ -374,7 +395,7 @@ main > section,
   display: block;
   font-family: var(--font-heading);
   font-size: 1.75rem;
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .fees li {
@@ -382,7 +403,7 @@ main > section,
   margin: 0;
   padding: var(--space-sm) var(--space-md);
   border-radius: var(--radius);
-  background-color: var(--pale-mint);
+  background-color: var(--mint);
 }
 
 .fees strong {
@@ -412,8 +433,8 @@ main > section,
   left: 0;
   width: 2.5rem;
   border-radius: 50%;
-  background-color: var(--mint);
-  font-family: var(--font-heading);
+  background-color: var(--raspberry);
+  color: var(--blush);
   font-weight: 600;
   line-height: 2.5rem;
   text-align: center;
@@ -447,7 +468,7 @@ fieldset {
   min-width: 0;
   margin: 0 0 var(--space-md);
   padding: var(--space-sm) var(--space-md) var(--space-md);
-  border: 2px solid var(--mint);
+  border: 2px solid var(--raspberry);
   border-radius: var(--radius);
 }
 
@@ -474,15 +495,15 @@ textarea {
   width: 100%;
   min-height: 3rem;
   padding: 0.5rem 0.75rem;
-  border: 2px solid var(--evergreen);
+  border: 2px solid var(--plum);
   border-radius: 0.5rem;
-  background-color: var(--white);
-  color: var(--evergreen);
+  background-color: var(--blush);
+  color: var(--plum);
   font: inherit;
 }
 
 ::placeholder {
-  color: var(--evergreen);
+  color: var(--plum);
   font-style: italic;
   opacity: 0.75;
 }
@@ -499,7 +520,7 @@ textarea {
   height: 1.5rem;
   min-height: 0;
   margin: 0;
-  accent-color: var(--evergreen);
+  accent-color: var(--raspberry);
 }
 
 .choice label {
@@ -527,12 +548,13 @@ textarea {
 /* 8. Footer ----------------------------------------------- */
 .site-footer {
   padding: var(--space-lg) var(--gutter);
-  background-color: var(--evergreen);
-  color: var(--white);
+  background-color: var(--plum);
+  color: var(--blush);
 }
 
 .site-footer a {
-  color: var(--white);
+  color: var(--blush);
+  text-decoration-color: var(--mint);
 }
 
 .site-footer p:last-child {
@@ -645,7 +667,7 @@ textarea {
   }
 
   .site-nav a {
-    background-color: transparent;
+    border-color: transparent;
     font-size: 1.0625rem;
   }
 
