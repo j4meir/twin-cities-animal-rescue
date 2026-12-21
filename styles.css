@@ -160,6 +160,24 @@ video {
   text-wrap: balance;
 }
 
+/* Snow falls slowly, but stays still for visitors who ask for less motion */
+@media (prefers-reduced-motion: no-preference) {
+  .holiday-banner {
+    animation: snow-fall 16s linear infinite;
+  }
+}
+
+/* Moves only the snow layer, by the height of one tile, so the loop is seamless */
+@keyframes snow-fall {
+  from {
+    background-position: center 0, center 0;
+  }
+
+  to {
+    background-position: center 0, center 200px;
+  }
+}
+
 .logo img {
   width: 8.5rem;
   border-radius: 0;
