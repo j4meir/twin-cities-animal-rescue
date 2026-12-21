@@ -63,6 +63,8 @@ All four pages share [`styles.css`](styles.css).
 | `rescue-pet_c.png` | Butterscotch the guinea pig, on the services page |
 | `rescue-volunteer_c.png` | Volunteer photo, on the services page |
 | `rescue-pet-spotlight_c.png` | Maple the tabby, on the about page |
+| `holiday-lights.svg` | String lights in the home page Christmas banner |
+| `holiday-snow.svg` | Snow in the home page Christmas banner |
 
 ## Notes
 

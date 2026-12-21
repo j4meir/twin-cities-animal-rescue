@@ -147,6 +147,19 @@ video {
   text-align: center;
 }
 
+/* Christmas banner, Home page only: string lights across the top, snow behind */
+.holiday-banner {
+  padding-top: 4.25rem;
+  padding-bottom: var(--space-md);
+  background-image: url("holiday-lights.svg"), url("holiday-snow.svg");
+  background-repeat: repeat-x, repeat;
+  background-position: center top;
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  line-height: 1.3;
+  text-wrap: balance;
+}
+
 .logo img {
   width: 8.5rem;
   border-radius: 0;
@@ -618,6 +631,11 @@ textarea {
 
 /* Desktops, 960px and up: wider spacing and full rows */
 @media (min-width: 60rem) {
+  .holiday-banner {
+    font-size: 2rem;
+    text-align: left;
+  }
+
   h1 {
     font-size: 2.75rem;
   }

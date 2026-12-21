@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240" height="64" viewBox="0 0 240 64">
+  <!-- One repeating tile of string lights in the site's four colors -->
+  <defs>
+    <radialGradient id="glow-mint"><stop offset="0" stop-color="#26daac" stop-opacity=".7"/><stop offset="1" stop-color="#26daac" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow-raspberry"><stop offset="0" stop-color="#d01f4c" stop-opacity=".9"/><stop offset="1" stop-color="#d01f4c" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow-blush"><stop offset="0" stop-color="#fff0f1" stop-opacity=".5"/><stop offset="1" stop-color="#fff0f1" stop-opacity="0"/></radialGradient>
+    <ellipse id="bulb" rx="6" ry="12"/>
+    <rect id="cap" x="-4.5" y="-18" width="9" height="9" rx="1.5"/>
+  </defs>
+  <path d="M0 8q15 8 30 4t30 -4q15 8 30 4t30 -4q15 8 30 4t30 -4q15 8 30 4t30 -4" fill="none" stroke="#26daac" stroke-opacity=".45" stroke-width="2"/>
+  <g>
+    <circle cx="30" cy="30" r="28" fill="url(#glow-mint)"/>
+    <circle cx="90" cy="30" r="28" fill="url(#glow-raspberry)"/>
+    <circle cx="150" cy="30" r="28" fill="url(#glow-mint)"/>
+    <circle cx="210" cy="30" r="28" fill="url(#glow-blush)"/>
+  </g>
+  <g fill="#26daac" fill-opacity=".45">
+    <use xlink:href="#cap" x="30" y="30"/><use xlink:href="#cap" x="90" y="30"/><use xlink:href="#cap" x="150" y="30"/><use xlink:href="#cap" x="210" y="30"/>
+  </g>
+  <use xlink:href="#bulb" x="30" y="30" fill="#26daac"/>
+  <use xlink:href="#bulb" x="90" y="30" fill="#d01f4c"/>
+  <use xlink:href="#bulb" x="150" y="30" fill="#26daac"/>
+  <use xlink:href="#bulb" x="210" y="30" fill="#fff0f1"/>
+</svg>
