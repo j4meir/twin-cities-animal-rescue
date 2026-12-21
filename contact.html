@@ -13,14 +13,20 @@
   <meta property="og:image:alt" content="A smiling volunteer using a wheelchair walks a happy Bernese mountain dog down a sunny park path.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="rescue-logo_c.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&amp;family=Source+Sans+3:wght@400;600&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <a href="index.html">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">
       <img src="rescue-logo_c.png" alt="Twin Cities Animal Rescue home page" width="200" height="184">
     </a>
-    <p>Every animal deserves a second chance.</p>
-    <nav aria-label="Main navigation">
+    <p class="tagline">Every animal deserves a second chance.</p>
+    <nav class="site-nav" aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="services.html">Adopt, Foster, and Volunteer</a></li>
@@ -30,140 +36,147 @@
     </nav>
   </header>
 
-  <main>
-    <h1>Contact Us and Get Involved</h1>
-    <p>Interested in volunteering, fostering, or adopting? Fill out the form below and a member of our team will reply within two business days.</p>
+  <main id="main-content">
+    <div class="page-title">
+      <h1>Contact Us and Get Involved</h1>
+      <p>Interested in volunteering, fostering, or adopting? Fill out the form below and a member of our team will reply within two business days.</p>
+    </div>
 
-    <section>
-      <h2>Volunteer and Foster Interest Form</h2>
-      <p>Fields marked "required" must be completed.</p>
-      <form action="#" method="post">
-        <fieldset>
-          <legend>Your Contact Information</legend>
-          <p>
-            <label for="full-name">Full name (required)</label>
-            <input type="text" id="full-name" name="full-name" autocomplete="name" minlength="2" maxlength="60" required>
-          </p>
-          <p>
-            <label for="email">Email address (required)</label>
-            <input type="email" id="email" name="email" autocomplete="email" placeholder="name@example.com" required>
-          </p>
-          <p>
-            <label for="phone">Phone number (optional, format 612-555-0142)</label>
-            <input type="tel" id="phone" name="phone" autocomplete="tel" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" title="Use the format 612-555-0142">
-          </p>
-          <p>
-            <label for="zip">ZIP code (required)</label>
-            <input type="text" id="zip" name="zip" autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}" title="Enter a 5-digit ZIP code" required>
-          </p>
-        </fieldset>
+    <div class="contact-layout">
+      <section class="contact-form">
+        <h2>Volunteer and Foster Interest Form</h2>
+        <p>Fields marked "required" must be completed.</p>
+        <p class="form-message" id="form-received" role="status">Thank you! Your form is complete. This is a practice site, so your answers were not sent to a real rescue.</p>
+        <form action="contact.html#form-received" method="get">
+          <fieldset>
+            <legend>Your Contact Information</legend>
+            <p>
+              <label for="full-name">Full name (required)</label>
+              <input type="text" id="full-name" name="full-name" autocomplete="name" minlength="2" maxlength="60" required>
+            </p>
+            <p>
+              <label for="email">Email address (required)</label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="name@example.com" required>
+            </p>
+            <p>
+              <label for="phone">Phone number (optional, format 612-555-0142)</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" title="Use the format 612-555-0142">
+            </p>
+            <p>
+              <label for="zip">ZIP code (required)</label>
+              <input type="text" id="zip" name="zip" autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}" title="Enter a 5-digit ZIP code" required>
+            </p>
+          </fieldset>
 
-        <fieldset>
-          <legend>I am interested in (required)</legend>
-          <p>
-            <input type="radio" id="interest-volunteer" name="interest-type" value="volunteer" required>
-            <label for="interest-volunteer">Volunteering</label>
-          </p>
-          <p>
-            <input type="radio" id="interest-foster" name="interest-type" value="foster">
-            <label for="interest-foster">Fostering an animal</label>
-          </p>
-          <p>
-            <input type="radio" id="interest-adoption" name="interest-type" value="adoption">
-            <label for="interest-adoption">Adoption information</label>
-          </p>
-        </fieldset>
+          <fieldset>
+            <legend>I am interested in (required)</legend>
+            <p class="choice">
+              <input type="radio" id="interest-volunteer" name="interest-type" value="volunteer" required>
+              <label for="interest-volunteer">Volunteering</label>
+            </p>
+            <p class="choice">
+              <input type="radio" id="interest-foster" name="interest-type" value="foster">
+              <label for="interest-foster">Fostering an animal</label>
+            </p>
+            <p class="choice">
+              <input type="radio" id="interest-adoption" name="interest-type" value="adoption">
+              <label for="interest-adoption">Adoption information</label>
+            </p>
+          </fieldset>
 
-        <fieldset>
-          <legend>Your Availability</legend>
-          <p>
-            <label for="availability">When are you usually available? (required)</label>
-            <select id="availability" name="availability" required>
-              <option value="">Choose one</option>
-              <option value="weekday-mornings">Weekday mornings</option>
-              <option value="weekday-afternoons">Weekday afternoons</option>
-              <option value="weekday-evenings">Weekday evenings</option>
-              <option value="weekends">Weekends</option>
-              <option value="flexible">Flexible</option>
-            </select>
-          </p>
-          <p>
-            <label for="hours">Hours per month you can give (required)</label>
-            <input type="number" id="hours" name="hours" min="1" max="160" step="1" required>
-          </p>
-          <p>
-            <label for="start-date">Earliest start date</label>
-            <input type="date" id="start-date" name="start-date">
-          </p>
-        </fieldset>
+          <fieldset>
+            <legend>Your Availability</legend>
+            <p>
+              <label for="availability">When are you usually available? (required)</label>
+              <select id="availability" name="availability" required>
+                <option value="">Choose one</option>
+                <option value="weekday-mornings">Weekday mornings</option>
+                <option value="weekday-afternoons">Weekday afternoons</option>
+                <option value="weekday-evenings">Weekday evenings</option>
+                <option value="weekends">Weekends</option>
+                <option value="flexible">Flexible</option>
+              </select>
+            </p>
+            <p>
+              <label for="hours">Hours per month you can give (required)</label>
+              <input type="number" id="hours" name="hours" min="1" max="160" step="1" required>
+            </p>
+            <p>
+              <label for="start-date">Earliest start date</label>
+              <input type="date" id="start-date" name="start-date">
+            </p>
+          </fieldset>
 
-        <fieldset>
-          <legend>Your Experience with Pets</legend>
-          <p>
-            <label for="experience">Experience level (required)</label>
-            <select id="experience" name="experience" required>
-              <option value="">Choose one</option>
-              <option value="none">No experience yet, but eager to learn</option>
-              <option value="pet-owner">I have owned pets</option>
-              <option value="fostered">I have fostered or volunteered before</option>
-              <option value="professional">I have professional animal care experience</option>
-            </select>
-          </p>
-          <p>
-            <label for="current-pets">Tell us about any pets you have now</label>
-            <input type="text" id="current-pets" name="current-pets" maxlength="100" placeholder="Example: one friendly senior dog">
-          </p>
-        </fieldset>
+          <fieldset>
+            <legend>Your Experience with Pets</legend>
+            <p>
+              <label for="experience">Experience level (required)</label>
+              <select id="experience" name="experience" required>
+                <option value="">Choose one</option>
+                <option value="none">No experience yet, but eager to learn</option>
+                <option value="pet-owner">I have owned pets</option>
+                <option value="fostered">I have fostered or volunteered before</option>
+                <option value="professional">I have professional animal care experience</option>
+              </select>
+            </p>
+            <p>
+              <label for="current-pets">Tell us about any pets you have now</label>
+              <input type="text" id="current-pets" name="current-pets" maxlength="100" placeholder="Example: one friendly senior dog">
+            </p>
+          </fieldset>
 
-        <fieldset>
-          <legend>Your Message</legend>
+          <fieldset>
+            <legend>Your Message</legend>
+            <p>
+              <label for="message">Short message (required, up to 500 characters)</label>
+              <textarea id="message" name="message" rows="5" cols="30" minlength="10" maxlength="500" required></textarea>
+            </p>
+            <p class="choice">
+              <input type="checkbox" id="age-confirm" name="age-confirm" value="yes" required>
+              <label for="age-confirm">I confirm that I am 18 years of age or older (required)</label>
+            </p>
+          </fieldset>
+
           <p>
-            <label for="message">Short message (required, up to 500 characters)</label>
-            <textarea id="message" name="message" rows="5" cols="30" minlength="10" maxlength="500" required></textarea>
+            <button class="button" type="submit">Submit Interest Form</button>
           </p>
-          <p>
-            <input type="checkbox" id="age-confirm" name="age-confirm" value="yes" required>
-            <label for="age-confirm">I confirm that I am 18 years of age or older (required)</label>
-          </p>
-        </fieldset>
+        </form>
+      </section>
 
-        <p>
-          <button type="submit">Submit Interest Form</button>
-        </p>
-      </form>
-    </section>
+      <div class="contact-info">
+        <section class="card">
+          <h2>Service Area</h2>
+          <p>We serve animals and families throughout the Minneapolis and Saint Paul metro area, including:</p>
+          <ul>
+            <li>Hennepin County</li>
+            <li>Ramsey County</li>
+            <li>Anoka County</li>
+            <li>Dakota County</li>
+            <li>Washington County</li>
+          </ul>
+          <p>Adopters and fosters must live within 60 miles of our Minneapolis adoption center.</p>
+        </section>
 
-    <section>
-      <h2>Service Area</h2>
-      <p>We serve animals and families throughout the Minneapolis and Saint Paul metro area, including:</p>
-      <ul>
-        <li>Hennepin County</li>
-        <li>Ramsey County</li>
-        <li>Anoka County</li>
-        <li>Dakota County</li>
-        <li>Washington County</li>
-      </ul>
-      <p>Adopters and fosters must live within 60 miles of our Minneapolis adoption center.</p>
-    </section>
-
-    <section>
-      <h2>Office Hours</h2>
-      <ul>
-        <li>Monday to Friday: <time datetime="10:00">10:00 a.m.</time> to <time datetime="18:00">6:00 p.m.</time></li>
-        <li>Saturday: <time datetime="10:00">10:00 a.m.</time> to <time datetime="16:00">4:00 p.m.</time> (adoption events)</li>
-        <li>Sunday: Closed</li>
-      </ul>
-      <address>
-        Twin Cities Animal Rescue<br>
-        1500 Rescue Way<br>
-        Minneapolis, MN 55401<br>
-        Phone: <a href="tel:+16125550142">(612) 555-0142</a><br>
-        Email: <a href="mailto:info@tcanimalrescue.org">info@tcanimalrescue.org</a>
-      </address>
-    </section>
+        <section class="card">
+          <h2>Office Hours</h2>
+          <ul>
+            <li>Monday to Friday: <time datetime="10:00">10:00 a.m.</time> to <time datetime="18:00">6:00 p.m.</time></li>
+            <li>Saturday: <time datetime="10:00">10:00 a.m.</time> to <time datetime="16:00">4:00 p.m.</time> (adoption events)</li>
+            <li>Sunday: Closed</li>
+          </ul>
+          <address>
+            Twin Cities Animal Rescue<br>
+            1500 Rescue Way<br>
+            Minneapolis, MN 55401<br>
+            Phone: <a href="tel:+16125550142">(612) 555-0142</a><br>
+            Email: <a href="mailto:info@tcanimalrescue.org">info@tcanimalrescue.org</a>
+          </address>
+        </section>
+      </div>
+    </div>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <p>Twin Cities Animal Rescue, 1500 Rescue Way, Minneapolis, MN 55401</p>
     <p>Phone: <a href="tel:+16125550142">(612) 555-0142</a> | Email: <a href="mailto:info@tcanimalrescue.org">info@tcanimalrescue.org</a></p>
     <p><small>&copy; 2026 Twin Cities Animal Rescue. A 501(c)(3) nonprofit organization.</small></p>

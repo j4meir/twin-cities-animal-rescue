@@ -2,7 +2,9 @@
 
 A four-page website for Twin Cities Animal Rescue, a nonprofit that finds homes for dogs, cats, and small animals in the Minneapolis and Saint Paul area.
 
-Created this site for Client C. It is built with HTML only, with no CSS or JavaScript.
+Created this site for Client C. It is built with HTML and one external CSS file, with no JavaScript.
+
+**Live site:** https://j4meir.github.io/twin-cities-animal-rescue/
 
 ![A smiling volunteer using a wheelchair walks a happy Bernese mountain dog down a sunny park path.](rescue-feature-large_c.png)
 
@@ -36,6 +38,20 @@ Keep all the files in the same folder. The pages link to each other and to the i
 - Alt text on every image, and navigation that marks the current page
 - Page descriptions and link preview tags
 
+## Design
+
+All four pages share [`styles.css`](styles.css).
+
+| Color | Hex | Used for |
+| --- | --- | --- |
+| Evergreen | `#0D3B33` | Text, page title bands, and footer |
+| Mint | `#26DAAC` | Buttons, current page, impact band, and card borders |
+| Pale mint | `#E9F9F4` | Alternating section backgrounds |
+| White | `#FFFFFF` | Page and card backgrounds |
+
+- **Fonts:** Poppins for headings and Source Sans 3 for body text
+- **Layout:** mobile-first Flexbox, with media queries at 640 pixels (40rem) and 960 pixels (60rem)
+
 ## Media
 
 | File | Used for |
@@ -51,4 +67,4 @@ Keep all the files in the same folder. The pages link to each other and to the i
 ## Notes
 
 - This is a project. The contact details, pets, partners, and statistics are sampled.
-- The form checks what visitors enter, but it isn't connected to a server, so submissions aren't sent or saved.
+- The form checks what visitors enter, but it isn't connected to a server, so submissions aren't delivered to anyone. A completed form shows a thank-you message on the page.

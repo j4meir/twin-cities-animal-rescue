@@ -13,14 +13,20 @@
   <meta property="og:image:alt" content="A smiling volunteer using a wheelchair walks a happy Bernese mountain dog down a sunny park path.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="rescue-logo_c.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&amp;family=Source+Sans+3:wght@400;600&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <a href="index.html">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">
       <img src="rescue-logo_c.png" alt="Twin Cities Animal Rescue home page" width="200" height="184">
     </a>
-    <p>Every animal deserves a second chance.</p>
-    <nav aria-label="Main navigation">
+    <p class="tagline">Every animal deserves a second chance.</p>
+    <nav class="site-nav" aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="services.html" aria-current="page">Adopt, Foster, and Volunteer</a></li>
@@ -30,68 +36,92 @@
     </nav>
   </header>
 
-  <main>
-    <h1>Adopt, Foster, and Volunteer</h1>
-    <p>Whether you are ready to welcome a new family member or can give a few hours a month, there is a place for you at Twin Cities Animal Rescue.</p>
+  <main id="main-content">
+    <div class="page-title">
+      <h1>Adopt, Foster, and Volunteer</h1>
+      <p>Whether you are ready to welcome a new family member or can give a few hours a month, there is a place for you at Twin Cities Animal Rescue.</p>
+    </div>
 
     <section id="adoption">
       <h2>Adoption Process Overview</h2>
-      <img src="rescue-pet_c.png" alt="Butterscotch, an adoptable ginger and white guinea pig, sits alert with whiskers forward and looks straight at the camera." width="300" height="300">
-      <p>Butterscotch is one of the many small animals waiting for a home right now. Our adoption process is designed to make a great match for both you and your new pet.</p>
-      <ol>
-        <li><strong>Browse adoptable animals.</strong> Meet our animals at an adoption event or ask our team about current pets.</li>
-        <li><strong>Submit an application.</strong> Tell us about your home, schedule, and any current pets.</li>
-        <li><strong>Meet and greet.</strong> Spend time with the animal and ask our adoption counselors questions.</li>
-        <li><strong>Home check.</strong> A volunteer confirms your space is safe and ready.</li>
-        <li><strong>Welcome home.</strong> Finalize the adoption fee and take your new companion home.</li>
-      </ol>
+      <div class="media">
+        <img src="rescue-pet_c.png" alt="Butterscotch, an adoptable ginger and white guinea pig, sits alert with whiskers forward and looks straight at the camera." width="300" height="300">
+        <div>
+          <p>Butterscotch is one of the many small animals waiting for a home right now. Our adoption process is designed to make a great match for both you and your new pet.</p>
+          <ol class="steps">
+            <li><strong>Browse adoptable animals.</strong> Meet our animals at an adoption event or ask our team about current pets.</li>
+            <li><strong>Submit an application.</strong> Tell us about your home, schedule, and any current pets.</li>
+            <li><strong>Meet and greet.</strong> Spend time with the animal and ask our adoption counselors questions.</li>
+            <li><strong>Home check.</strong> A volunteer confirms your space is safe and ready.</li>
+            <li><strong>Welcome home.</strong> Finalize the adoption fee and take your new companion home.</li>
+          </ol>
+        </div>
+      </div>
       <h3>Adoption Fees</h3>
-      <ul>
-        <li>Dogs: $150 to $300</li>
-        <li>Cats: $75 to $150</li>
-        <li>Small animals: $25 to $50</li>
+      <ul class="fees">
+        <li>Dogs: <strong>$150 to $300</strong></li>
+        <li>Cats: <strong>$75 to $150</strong></li>
+        <li>Small animals: <strong>$25 to $50</strong></li>
       </ul>
       <p>Every adoption includes spay or neuter surgery, age-appropriate vaccines, and a microchip.</p>
     </section>
 
-    <section id="foster">
+    <section id="foster" class="band-pale">
       <h2>Foster Program Overview</h2>
       <p>Foster families give animals a quiet, loving place to recover from surgery, grow up, or gain confidence before adoption. Most placements last two to eight weeks.</p>
-      <h3>What We Provide</h3>
-      <ul>
-        <li>Food, litter, crates, and other supplies</li>
-        <li>All veterinary care at our partner clinics</li>
-        <li>A foster coordinator available by phone seven days a week</li>
-      </ul>
-      <h3>What We Ask of Fosters</h3>
-      <ul>
-        <li>A safe, indoor space for the animal</li>
-        <li>Transportation to vet visits and adoption events</li>
-        <li>Regular updates and photos to help us find the right adopter</li>
-      </ul>
+      <div class="cards">
+        <div class="card">
+          <h3>What We Provide</h3>
+          <ul>
+            <li>Food, litter, crates, and other supplies</li>
+            <li>All veterinary care at our partner clinics</li>
+            <li>A foster coordinator available by phone seven days a week</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>What We Ask of Fosters</h3>
+          <ul>
+            <li>A safe, indoor space for the animal</li>
+            <li>Transportation to vet visits and adoption events</li>
+            <li>Regular updates and photos to help us find the right adopter</li>
+          </ul>
+        </div>
+      </div>
     </section>
 
     <section id="volunteer">
       <h2>Volunteer Role Descriptions</h2>
-      <img src="rescue-volunteer_c.png" alt="A volunteer in a white Volunteer T-shirt kneels beside a smiling golden-brown rescue dog and holds its paw." width="300" height="300">
-      <p>Volunteers are the heart of our rescue. All roles include free training, and most require a commitment of just four hours a month.</p>
-      <dl>
-        <dt>Dog Walker</dt>
-        <dd>Take adoptable dogs on daily walks and help them practice leash manners.</dd>
-        <dt>Cat Socializer</dt>
-        <dd>Spend quiet time with shy cats so they become comfortable around people.</dd>
-        <dt>Adoption Event Helper</dt>
-        <dd>Set up weekend events, greet visitors, and answer questions about our animals.</dd>
-        <dt>Transport Driver</dt>
-        <dd>Drive animals between foster homes, vet clinics, and adoption events.</dd>
-        <dt>Fundraising and Outreach Volunteer</dt>
-        <dd>Help plan community fundraisers and share our mission at local events.</dd>
+      <div class="media">
+        <img src="rescue-volunteer_c.png" alt="A volunteer in a white Volunteer T-shirt kneels beside a smiling golden-brown rescue dog and holds its paw." width="300" height="300">
+        <p>Volunteers are the heart of our rescue. All roles include free training, and most require a commitment of just four hours a month.</p>
+      </div>
+      <dl class="cards">
+        <div class="card">
+          <dt>Dog Walker</dt>
+          <dd>Take adoptable dogs on daily walks and help them practice leash manners.</dd>
+        </div>
+        <div class="card">
+          <dt>Cat Socializer</dt>
+          <dd>Spend quiet time with shy cats so they become comfortable around people.</dd>
+        </div>
+        <div class="card">
+          <dt>Adoption Event Helper</dt>
+          <dd>Set up weekend events, greet visitors, and answer questions about our animals.</dd>
+        </div>
+        <div class="card">
+          <dt>Transport Driver</dt>
+          <dd>Drive animals between foster homes, vet clinics, and adoption events.</dd>
+        </div>
+        <div class="card">
+          <dt>Fundraising and Outreach Volunteer</dt>
+          <dd>Help plan community fundraisers and share our mission at local events.</dd>
+        </div>
       </dl>
-      <p>Ready to help? <a href="contact.html">Send us your volunteer or foster interest form</a>.</p>
+      <p class="next-step">Ready to help? <a href="contact.html">Send us your volunteer or foster interest form</a>.</p>
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <p>Twin Cities Animal Rescue, 1500 Rescue Way, Minneapolis, MN 55401</p>
     <p>Phone: <a href="tel:+16125550142">(612) 555-0142</a> | Email: <a href="mailto:info@tcanimalrescue.org">info@tcanimalrescue.org</a></p>
     <p><small>&copy; 2026 Twin Cities Animal Rescue. A 501(c)(3) nonprofit organization.</small></p>

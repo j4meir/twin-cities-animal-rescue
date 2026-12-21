@@ -1,0 +1,681 @@
+/* ==========================================================
+   Twin Cities Animal Rescue: shared styles for all four pages
+   Mobile-first: the base rules are the phone layout, and the
+   media queries at the end adjust it for larger screens.
+
+   1. Design system   5. Page sections
+   2. Base elements   6. Cards and lists
+   3. Header and nav  7. Form
+   4. Links, buttons  8. Footer
+                      9. Larger screens
+   ========================================================== */
+
+/* 1. Design system ---------------------------------------- */
+:root {
+  /* Four colors, led by the mint green in the rescue's logo */
+  --evergreen: #0d3b33; /* text, dark bands, borders */
+  --mint: #26daac;      /* buttons, highlights, accents */
+  --pale-mint: #e9f9f4; /* soft section backgrounds */
+  --white: #ffffff;     /* page and card backgrounds */
+
+  /* Two font families */
+  --font-heading: "Poppins", Arial, sans-serif;
+  --font-body: "Source Sans 3", Arial, sans-serif;
+
+  /* One spacing scale */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+
+  --radius: 0.75rem;
+  /* Keeps content 70rem wide and centered while backgrounds run edge to edge */
+  --gutter: max(1.25rem, calc((100% - 70rem) / 2));
+}
+
+/* 2. Base elements ---------------------------------------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--white);
+  color: var(--evergreen);
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+legend,
+dt {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+h1 {
+  margin: 0 0 var(--space-sm);
+  font-size: 2rem;
+}
+
+h2 {
+  margin: 0 0 var(--space-sm);
+  font-size: 1.5rem;
+}
+
+h3,
+dt {
+  margin: 0 0 var(--space-xs);
+  font-size: 1.1875rem;
+}
+
+p,
+ul,
+ol,
+dl {
+  margin: 0 0 var(--space-sm);
+}
+
+/* Short lines are easier to read */
+p,
+li {
+  max-width: 65ch;
+}
+
+ul,
+ol {
+  padding-left: 1.25rem;
+}
+
+li {
+  margin-bottom: var(--space-xs);
+}
+
+li::marker {
+  font-weight: 600;
+}
+
+dd {
+  margin: 0;
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+}
+
+/* 3. Header and navigation -------------------------------- */
+.skip-link {
+  position: absolute;
+  left: -999rem;
+  z-index: 1;
+  padding: var(--space-xs) var(--space-sm);
+  background-color: var(--mint);
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+.site-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: var(--space-sm);
+}
+
+.tagline {
+  order: -1; /* shows as a slim strip above the logo */
+  align-self: stretch;
+  max-width: none;
+  margin: 0;
+  padding: var(--space-xs) var(--gutter);
+  background-color: var(--evergreen);
+  color: var(--white);
+  font-size: 1rem;
+  text-align: center;
+}
+
+.logo img {
+  width: 8.5rem;
+}
+
+.site-nav {
+  width: 100%;
+  padding: 0 var(--gutter);
+}
+
+.site-nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav li {
+  max-width: none;
+  margin: 0;
+}
+
+.site-nav a {
+  display: block;
+  padding: 0.625rem var(--space-sm);
+  border-radius: var(--radius);
+  background-color: var(--pale-mint);
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+}
+
+.site-nav a:hover {
+  text-decoration: underline;
+}
+
+.site-nav a[aria-current="page"] {
+  background-color: var(--mint);
+}
+
+/* 4. Links and buttons ------------------------------------ */
+a {
+  color: var(--evergreen);
+  font-weight: 600;
+  text-decoration-color: var(--mint);
+  text-decoration-thickness: 0.15em;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-color: currentColor;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+video:focus-visible {
+  outline: 3px solid var(--evergreen);
+  outline-offset: 3px;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border: 2px solid var(--mint);
+  border-radius: var(--radius);
+  background-color: var(--mint);
+  color: var(--evergreen);
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  border-color: var(--evergreen);
+  text-decoration: underline;
+}
+
+.button-outline {
+  background-color: transparent;
+  color: var(--white);
+}
+
+.button-row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin: var(--space-md) 0 0;
+}
+
+.next-step {
+  margin: var(--space-md) 0 0;
+}
+
+/* 5. Page sections ---------------------------------------- */
+main > section,
+.hero,
+.page-title,
+.split,
+.contact-layout {
+  padding: var(--space-lg) var(--gutter);
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  background-color: var(--evergreen);
+  color: var(--white);
+}
+
+.hero h2 {
+  color: var(--mint);
+  font-size: 1.25rem;
+}
+
+.hero img {
+  width: 100%;
+}
+
+.hero a:focus-visible,
+.site-footer a:focus-visible {
+  outline-color: var(--white);
+}
+
+.page-title {
+  background-color: var(--evergreen);
+  color: var(--white);
+}
+
+.page-title h1,
+.page-title p {
+  margin-bottom: 0;
+}
+
+.page-title p {
+  margin-top: var(--space-sm);
+}
+
+.band-mint {
+  background-color: var(--mint);
+}
+
+.band-pale {
+  background-color: var(--pale-mint);
+}
+
+/* Two blocks that stack on phones and sit side by side later */
+.split,
+.media {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.split {
+  gap: var(--space-lg);
+}
+
+.split video {
+  width: 100%;
+  aspect-ratio: 1920 / 1012; /* matches the video file */
+  background-color: var(--evergreen);
+}
+
+.media {
+  margin: 0 0 var(--space-md);
+}
+
+.media img {
+  width: 100%;
+  max-width: 22rem;
+}
+
+.media p:last-child {
+  margin-bottom: 0;
+}
+
+/* 6. Cards and lists -------------------------------------- */
+.cards,
+.stats,
+.fees {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin: 0 0 var(--space-md);
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  flex: 1 1 100%;
+  padding: var(--space-md);
+  border: 2px solid var(--mint);
+  border-radius: var(--radius);
+  background-color: var(--white);
+}
+
+.card > :last-child {
+  margin-bottom: 0;
+}
+
+.stats {
+  margin: var(--space-md) 0 0;
+}
+
+.stats li {
+  flex: 1 1 100%;
+  max-width: none;
+  margin: 0;
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius);
+  background-color: var(--white);
+  line-height: 1.4;
+}
+
+.stats strong {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+.fees li {
+  flex: 1 1 100%;
+  margin: 0;
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius);
+  background-color: var(--pale-mint);
+}
+
+.fees strong {
+  display: block;
+}
+
+/* Numbered adoption steps */
+.steps {
+  margin: var(--space-md) 0 0;
+  padding: 0;
+  counter-reset: step;
+  list-style: none;
+}
+
+.steps li {
+  position: relative;
+  min-height: 2.5rem;
+  margin-bottom: var(--space-sm);
+  padding-left: 3.5rem;
+  counter-increment: step;
+}
+
+.steps li::before {
+  content: counter(step);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 2.5rem;
+  border-radius: 50%;
+  background-color: var(--mint);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 2.5rem;
+  text-align: center;
+}
+
+/* 7. Form ------------------------------------------------- */
+.contact-layout {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.contact-info .card {
+  flex: none;
+}
+
+address {
+  font-style: normal;
+}
+
+fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  min-width: 0;
+  margin: 0 0 var(--space-md);
+  padding: var(--space-sm) var(--space-md) var(--space-md);
+  border: 2px solid var(--mint);
+  border-radius: var(--radius);
+}
+
+legend {
+  padding: 0 var(--space-xs);
+  font-size: 1.1875rem;
+}
+
+fieldset p {
+  flex: 1 1 100%;
+  max-width: none;
+  margin: 0;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.5rem 0.75rem;
+  border: 2px solid var(--evergreen);
+  border-radius: 0.5rem;
+  background-color: var(--white);
+  color: var(--evergreen);
+  font: inherit;
+}
+
+::placeholder {
+  color: var(--evergreen);
+  font-style: italic;
+  opacity: 0.75;
+}
+
+.choice {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.choice input {
+  flex: none;
+  width: 1.5rem;
+  height: 1.5rem;
+  min-height: 0;
+  margin: 0;
+  accent-color: var(--evergreen);
+}
+
+.choice label {
+  margin: 0;
+  padding: 0.5rem 0;
+}
+
+.contact-form .button {
+  width: 100%;
+}
+
+/* Hidden until the form is submitted and the page jumps to it */
+.form-message {
+  display: none;
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius);
+  background-color: var(--mint);
+  font-weight: 600;
+}
+
+.form-message:target {
+  display: block;
+}
+
+/* 8. Footer ----------------------------------------------- */
+.site-footer {
+  padding: var(--space-lg) var(--gutter);
+  background-color: var(--evergreen);
+  color: var(--white);
+}
+
+.site-footer a {
+  color: var(--white);
+}
+
+.site-footer p:last-child {
+  margin-bottom: 0;
+}
+
+/* 9. Larger screens --------------------------------------- */
+
+/* Tablets, 640px and up: two columns where there is room */
+@media (min-width: 40rem) {
+  .site-nav ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .site-nav li {
+    flex: 1 1 40%;
+  }
+
+  .button-row {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .media {
+    flex-direction: row;
+    align-items: center;
+    gap: var(--space-lg);
+  }
+
+  .media img {
+    width: 40%;
+  }
+
+  .media > :not(img) {
+    flex: 1;
+  }
+
+  .card,
+  .stats li {
+    flex-basis: 40%;
+  }
+
+  .fees li {
+    flex-basis: 0;
+  }
+
+  /* Keeps inputs level when a neighboring label wraps to two lines */
+  fieldset {
+    align-items: flex-end;
+  }
+
+  fieldset p:not(.choice) {
+    flex-basis: 40%;
+  }
+
+  .contact-form .button {
+    width: auto;
+  }
+}
+
+/* Desktops, 960px and up: wider spacing and full rows */
+@media (min-width: 60rem) {
+  h1 {
+    font-size: 2.75rem;
+  }
+
+  h2 {
+    font-size: 1.875rem;
+  }
+
+  main > section,
+  .hero,
+  .page-title,
+  .split,
+  .contact-layout {
+    padding-top: var(--space-xl);
+    padding-bottom: var(--space-xl);
+  }
+
+  .site-header {
+    flex-flow: row wrap;
+    justify-content: space-between;
+  }
+
+  .tagline {
+    flex: 1 0 100%;
+  }
+
+  .logo {
+    margin-left: var(--gutter);
+  }
+
+  .logo img {
+    width: 7.5rem;
+  }
+
+  .site-nav {
+    width: auto;
+    margin-right: var(--gutter);
+    padding: 0;
+  }
+
+  .site-nav ul {
+    flex-wrap: nowrap;
+  }
+
+  .site-nav li {
+    flex: none;
+  }
+
+  .site-nav a {
+    background-color: transparent;
+    font-size: 1.0625rem;
+  }
+
+  .hero,
+  .split,
+  .contact-layout {
+    flex-direction: row;
+    gap: var(--space-xl);
+  }
+
+  .hero {
+    align-items: center;
+  }
+
+  .hero-text,
+  .hero picture,
+  .split > section {
+    flex: 1;
+  }
+
+  .stats li,
+  .cards .card {
+    flex-basis: 0;
+  }
+
+  .contact-form {
+    flex: 2;
+  }
+
+  .contact-info {
+    flex: 1;
+  }
+}

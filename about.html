@@ -13,14 +13,20 @@
   <meta property="og:image:alt" content="A smiling volunteer using a wheelchair walks a happy Bernese mountain dog down a sunny park path.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="rescue-logo_c.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&amp;family=Source+Sans+3:wght@400;600&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <a href="index.html">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">
       <img src="rescue-logo_c.png" alt="Twin Cities Animal Rescue home page" width="200" height="184">
     </a>
-    <p>Every animal deserves a second chance.</p>
-    <nav aria-label="Main navigation">
+    <p class="tagline">Every animal deserves a second chance.</p>
+    <nav class="site-nav" aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="services.html">Adopt, Foster, and Volunteer</a></li>
@@ -30,8 +36,10 @@
     </nav>
   </header>
 
-  <main>
-    <h1>About Twin Cities Animal Rescue</h1>
+  <main id="main-content">
+    <div class="page-title">
+      <h1>About Twin Cities Animal Rescue</h1>
+    </div>
 
     <section>
       <h2>Our Story</h2>
@@ -39,9 +47,9 @@
       <p>Today we operate an adoption center, a low-cost spay and neuter program, and a network of more than 300 foster homes. We are still powered by the same idea that started it all: when neighbors work together, every animal can find a safe place to land.</p>
     </section>
 
-    <section>
+    <section class="band-pale">
       <h2>Pet Spotlight</h2>
-      <figure>
+      <figure class="media">
         <img src="rescue-pet-spotlight_c.png" alt="Maple, a young brown tabby cat with striped fur and bright amber eyes, looks calmly toward the camera." width="300" height="300">
         <figcaption>Pet Spotlight: Maple is a two-year-old tabby who arrived as a shy stray and blossomed in foster care. She loves sunny windowsills and gentle chin scratches, and she is ready for her forever home.</figcaption>
       </figure>
@@ -49,35 +57,45 @@
 
     <section>
       <h2>Our Core Values</h2>
-      <dl>
-        <dt>Compassion</dt>
-        <dd>We treat every animal and every person with kindness and respect.</dd>
-        <dt>Transparency</dt>
-        <dd>We share how donations are used and report our outcomes to the community each year.</dd>
-        <dt>Community</dt>
-        <dd>We believe the Twin Cities are stronger when neighbors care for animals together.</dd>
-        <dt>Responsible Care</dt>
-        <dd>We provide complete medical care and carefully match each animal with the right home.</dd>
-        <dt>Action</dt>
-        <dd>We turn hope into results through adoption, fostering, education, and outreach.</dd>
+      <dl class="cards">
+        <div class="card">
+          <dt>Compassion</dt>
+          <dd>We treat every animal and every person with kindness and respect.</dd>
+        </div>
+        <div class="card">
+          <dt>Transparency</dt>
+          <dd>We share how donations are used and report our outcomes to the community each year.</dd>
+        </div>
+        <div class="card">
+          <dt>Community</dt>
+          <dd>We believe the Twin Cities are stronger when neighbors care for animals together.</dd>
+        </div>
+        <div class="card">
+          <dt>Responsible Care</dt>
+          <dd>We provide complete medical care and carefully match each animal with the right home.</dd>
+        </div>
+        <div class="card">
+          <dt>Action</dt>
+          <dd>We turn hope into results through adoption, fostering, education, and outreach.</dd>
+        </div>
       </dl>
     </section>
 
-    <section id="partners">
+    <section id="partners" class="band-pale">
       <h2>Partner Acknowledgments</h2>
       <p>Our work is possible because of the generous support of these community partners:</p>
-      <ul>
+      <ul class="partners">
         <li><strong>Lakeside Veterinary Clinic</strong> provides discounted medical care and surgeries.</li>
         <li><strong>North Loop Pet Supply</strong> donates food, toys, and bedding every month.</li>
         <li><strong>Mississippi River Credit Union</strong> sponsors our annual adoption festival.</li>
         <li><strong>Saint Paul Neighborhood Library Network</strong> hosts our free pet care workshops.</li>
         <li><strong>Metro Area Shelter Alliance</strong> partners with us to transfer animals and share resources.</li>
       </ul>
-      <p>Interested in becoming a partner? <a href="contact.html">Contact our team</a>.</p>
+      <p class="next-step">Interested in becoming a partner? <a href="contact.html">Contact our team</a>.</p>
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <p>Twin Cities Animal Rescue, 1500 Rescue Way, Minneapolis, MN 55401</p>
     <p>Phone: <a href="tel:+16125550142">(612) 555-0142</a> | Email: <a href="mailto:info@tcanimalrescue.org">info@tcanimalrescue.org</a></p>
     <p><small>&copy; 2026 Twin Cities Animal Rescue. A 501(c)(3) nonprofit organization.</small></p>

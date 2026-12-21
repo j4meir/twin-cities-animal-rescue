@@ -13,14 +13,20 @@
   <meta property="og:image:alt" content="A smiling volunteer using a wheelchair walks a happy Bernese mountain dog down a sunny park path.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="rescue-logo_c.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&amp;family=Source+Sans+3:wght@400;600&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <a href="index.html">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">
       <img src="rescue-logo_c.png" alt="Twin Cities Animal Rescue home page" width="200" height="184">
     </a>
-    <p>Every animal deserves a second chance.</p>
-    <nav aria-label="Main navigation">
+    <p class="tagline">Every animal deserves a second chance.</p>
+    <nav class="site-nav" aria-label="Main navigation">
       <ul>
         <li><a href="index.html" aria-current="page">Home</a></li>
         <li><a href="services.html">Adopt, Foster, and Volunteer</a></li>
@@ -30,18 +36,31 @@
     </nav>
   </header>
 
-  <main>
-    <h1>Helping Twin Cities Animals Find Their Way Home</h1>
+  <main id="main-content">
+    <div class="hero">
+      <div class="hero-text">
+        <h1>Helping Twin Cities Animals Find Their Way Home</h1>
 
-    <section>
-      <h2>Our Mission</h2>
-      <p>Twin Cities Animal Rescue rescues, rehabilitates, and rehomes dogs, cats, and small animals across Minneapolis, Saint Paul, and the surrounding metro. We work with volunteers, foster families, and community partners so that every animal in our care gets medical treatment, patience, and a loving family.</p>
-    </section>
+        <section>
+          <h2>Our Mission</h2>
+          <p>Twin Cities Animal Rescue rescues, rehabilitates, and rehomes dogs, cats, and small animals across Minneapolis, Saint Paul, and the surrounding metro. We work with volunteers, foster families, and community partners so that every animal in our care gets medical treatment, patience, and a loving family.</p>
+        </section>
 
-    <section>
+        <p class="button-row">
+          <a class="button" href="services.html#adoption">Adopt a pet</a>
+          <a class="button button-outline" href="contact.html">Volunteer or foster</a>
+        </p>
+      </div>
+      <picture>
+        <source media="(min-width: 800px)" srcset="rescue-feature-large_c.png" width="720" height="496">
+        <img src="rescue-feature-small_c.png" alt="A smiling volunteer using a wheelchair walks a happy Bernese mountain dog down a sunny, tree-lined park path." width="300" height="300">
+      </picture>
+    </div>
+
+    <section class="band-mint">
       <h2>Our Impact</h2>
       <p>Thanks to our community, here is what we accomplished last year:</p>
-      <ul>
+      <ul class="stats">
         <li><strong>1,240</strong> animals adopted into permanent homes</li>
         <li><strong>310</strong> active foster families caring for animals in their homes</li>
         <li><strong>850</strong> volunteers who gave more than 42,000 hours</li>
@@ -50,47 +69,47 @@
       </ul>
     </section>
 
-    <section>
-      <h2>Meet the People Who Make It Happen</h2>
-      <picture>
-        <source media="(min-width: 800px)" srcset="rescue-feature-large_c.png" width="720" height="496">
-        <img src="rescue-feature-small_c.png" alt="A smiling volunteer using a wheelchair walks a happy Bernese mountain dog down a sunny, tree-lined park path." width="300" height="300">
-      </picture>
-      <p>Adoptions are only the beginning. Our adopters, fosters, and volunteers come from every corner of the Twin Cities, and our animals help them get outside, stay active, and feel connected to their neighborhoods.</p>
-    </section>
+    <div class="split">
+      <section>
+        <h2>Meet the People Who Make It Happen</h2>
+        <p>Adoptions are only the beginning. Our adopters, fosters, and volunteers come from every corner of the Twin Cities, and our animals help them get outside, stay active, and feel connected to their neighborhoods.</p>
+      </section>
 
-    <section>
-      <h2>A Message from Our Executive Director</h2>
-      <video controls width="320" height="180" preload="metadata">
-        <source src="rescue-message_c.mp4" type="video/mp4">
-        <p>Your browser does not support embedded video. In this short message, our executive director thanks the community and invites you to adopt, foster, or volunteer. The video shows a family sitting in the grass with a brown and white puppy. You can <a href="rescue-message_c.mp4">download the video message</a> instead.</p>
-      </video>
-    </section>
+      <section>
+        <h2>A Message from Our Executive Director</h2>
+        <video controls width="320" height="180" preload="metadata">
+          <source src="rescue-message_c.mp4" type="video/mp4">
+          <p>Your browser does not support embedded video. In this short message, our executive director thanks the community and invites you to adopt, foster, or volunteer. The video shows a family sitting in the grass with a brown and white puppy. You can <a href="rescue-message_c.mp4">download the video message</a> instead.</p>
+        </video>
+      </section>
+    </div>
 
-    <section>
+    <section class="band-pale">
       <h2>How You Can Help</h2>
       <p>There are many ways to make a difference for animals in need. Choose the one that fits your life.</p>
-      <article>
-        <h3>Adopt</h3>
-        <p>Give a rescued dog, cat, or small animal a permanent home. <a href="services.html#adoption">Learn about our adoption process</a>.</p>
-      </article>
-      <article>
-        <h3>Foster</h3>
-        <p>Open your home for a few weeks and help an animal heal and grow more confident. <a href="services.html#foster">Learn about fostering</a>.</p>
-      </article>
-      <article>
-        <h3>Volunteer</h3>
-        <p>Walk dogs, socialize cats, help at adoption events, or drive animals to vet visits. <a href="services.html#volunteer">See volunteer roles</a>.</p>
-      </article>
-      <article>
-        <h3>Donate or Partner</h3>
-        <p>Donations and business partnerships pay for food, medical care, and supplies. <a href="about.html#partners">Meet our community partners</a>.</p>
-      </article>
-      <p><a href="contact.html">Fill out our volunteer and foster interest form</a> to get started.</p>
+      <div class="cards">
+        <article class="card">
+          <h3>Adopt</h3>
+          <p>Give a rescued dog, cat, or small animal a permanent home. <a href="services.html#adoption">Learn about our adoption process</a>.</p>
+        </article>
+        <article class="card">
+          <h3>Foster</h3>
+          <p>Open your home for a few weeks and help an animal heal and grow more confident. <a href="services.html#foster">Learn about fostering</a>.</p>
+        </article>
+        <article class="card">
+          <h3>Volunteer</h3>
+          <p>Walk dogs, socialize cats, help at adoption events, or drive animals to vet visits. <a href="services.html#volunteer">See volunteer roles</a>.</p>
+        </article>
+        <article class="card">
+          <h3>Donate or Partner</h3>
+          <p>Donations and business partnerships pay for food, medical care, and supplies. <a href="about.html#partners">Meet our community partners</a>.</p>
+        </article>
+      </div>
+      <p class="next-step"><a href="contact.html">Fill out our volunteer and foster interest form</a> to get started.</p>
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <p>Twin Cities Animal Rescue, 1500 Rescue Way, Minneapolis, MN 55401</p>
     <p>Phone: <a href="tel:+16125550142">(612) 555-0142</a> | Email: <a href="mailto:info@tcanimalrescue.org">info@tcanimalrescue.org</a></p>
     <p><small>&copy; 2026 Twin Cities Animal Rescue. A 501(c)(3) nonprofit organization.</small></p>
