@@ -1,0 +1,54 @@
+# Twin Cities Animal Rescue
+
+A four-page website for Twin Cities Animal Rescue, a nonprofit that finds homes for dogs, cats, and small animals in the Minneapolis and Saint Paul area.
+
+Jameir Jackson created this site for Touchstone Task 2 (Client C). It is built with HTML only, with no CSS or JavaScript.
+
+![A smiling volunteer using a wheelchair walks a happy Bernese mountain dog down a sunny park path.](rescue-feature-large_c.png)
+
+## Pages
+
+| File | Page | What it covers |
+| --- | --- | --- |
+| [`index.html`](index.html) | Home | Mission, impact numbers, director's video message, and ways to help |
+| [`services.html`](services.html) | Adopt, Foster, and Volunteer | Adoption steps and fees, foster program, and volunteer roles |
+| [`about.html`](about.html) | About Our Rescue | History, pet spotlight, core values, and community partners |
+| [`contact.html`](contact.html) | Contact and Get Involved | Volunteer and foster interest form, service area, and office hours |
+
+## View the site
+
+**On your computer:** download or clone the repository, then open `index.html` in a browser.
+
+**In GitHub Codespaces:** run this command in the terminal, then open port 8000 from the Ports tab.
+
+```bash
+python3 -m http.server 8000
+```
+
+Keep all the files in the same folder. The pages link to each other and to the images and video by file name.
+
+## HTML features
+
+- Semantic structure with `header`, `nav`, `main`, `section`, `article`, and `footer`
+- A `picture` element that shows a wider image on screens at least 800 pixels wide
+- A video with playback controls and a text fallback
+- A form with labels, grouped fields, and built-in browser validation
+- Alt text on every image, and navigation that marks the current page
+- Page descriptions and link preview tags
+
+## Media
+
+| File | Used for |
+| --- | --- |
+| `rescue-logo_c.png` | Logo and browser tab icon |
+| `rescue-feature-large_c.png` | Home page image on wide screens, and link previews |
+| `rescue-feature-small_c.png` | Home page image on small screens |
+| `rescue-message_c.mp4` | Director's video message |
+| `rescue-pet_c.png` | Butterscotch the guinea pig, on the services page |
+| `rescue-volunteer_c.png` | Volunteer photo, on the services page |
+| `rescue-pet-spotlight_c.png` | Maple the tabby, on the about page |
+
+## Notes
+
+- This is a class project. The contact details, pets, partners, and statistics are sample content.
+- The form checks what visitors enter, but it isn't connected to a server, so submissions aren't sent or saved.
