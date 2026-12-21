@@ -2,7 +2,7 @@
 
 A four-page website for Twin Cities Animal Rescue, a nonprofit that finds homes for dogs, cats, and small animals in the Minneapolis and Saint Paul area.
 
-Jameir Jackson created this site for Touchstone Task 2 (Client C). It is built with HTML only, with no CSS or JavaScript.
+Created this site for Client C. It is built with HTML only, with no CSS or JavaScript.
 
 ![A smiling volunteer using a wheelchair walks a happy Bernese mountain dog down a sunny park path.](rescue-feature-large_c.png)
 
@@ -50,5 +50,5 @@ Keep all the files in the same folder. The pages link to each other and to the i
 
 ## Notes
 
-- This is a class project. The contact details, pets, partners, and statistics are sample content.
+- This is a project. The contact details, pets, partners, and statistics are sampled.
 - The form checks what visitors enter, but it isn't connected to a server, so submissions aren't sent or saved.
