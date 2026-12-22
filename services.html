@@ -59,11 +59,38 @@
       </div>
       <h3>Adoption Fees</h3>
       <ul class="fees">
-        <li>Dogs: <strong>$150 to $300</strong></li>
-        <li>Cats: <strong>$75 to $150</strong></li>
-        <li>Small animals: <strong>$25 to $50</strong></li>
+        <li data-pet="dog" data-low="150" data-high="300">Dogs: <strong>$150 to $300</strong></li>
+        <li data-pet="cat" data-low="75" data-high="150">Cats: <strong>$75 to $150</strong></li>
+        <li data-pet="small animal" data-low="25" data-high="50">Small animals: <strong>$25 to $50</strong></li>
       </ul>
       <p>Every adoption includes spay or neuter surgery, age-appropriate vaccines, and a microchip.</p>
+
+      <form id="fee-estimator" class="estimator card" hidden>
+        <h3>Estimate Your Adoption Fee</h3>
+        <div class="estimator-fields">
+          <p>
+            <label for="pet-type">What kind of pet?</label>
+            <select id="pet-type" name="pet-type">
+              <option value="dog">Dog</option>
+              <option value="cat">Cat</option>
+              <option value="small animal">Small animal</option>
+            </select>
+          </p>
+          <p>
+            <label for="pet-count">How many?</label>
+            <select id="pet-count" name="pet-count">
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+            </select>
+          </p>
+          <p>
+            <button class="button" type="submit">Estimate my fee</button>
+          </p>
+        </div>
+        <div id="fee-result" class="fee-result" role="status"></div>
+        <p id="fee-next" hidden><a href="contact.html">Ask us about adopting</a></p>
+      </form>
     </section>
 
     <section id="foster" class="band-mint">
@@ -126,5 +153,6 @@
     <p>Phone: <a href="tel:+16125550142">(612) 555-0142</a> | Email: <a href="mailto:info@tcanimalrescue.org">info@tcanimalrescue.org</a></p>
     <p><small>&copy; 2026 Twin Cities Animal Rescue. A 501(c)(3) nonprofit organization.</small></p>
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>

@@ -35,6 +35,10 @@
 }
 
 /* 2. Base elements ---------------------------------------- */
+[hidden] {
+  display: none !important;
+}
+
 *,
 *::before,
 *::after {
@@ -471,6 +475,41 @@ main > section,
   text-align: center;
 }
 
+/* Fee estimator: stacks on phones, one row on larger screens */
+.estimator {
+  margin-top: var(--space-md);
+}
+
+.estimator-fields {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-sm);
+}
+
+.estimator-fields p {
+  flex: 1 1 12rem;
+  margin: 0;
+}
+
+.estimator-fields .button {
+  width: 100%;
+}
+
+.fee-result:not(:empty) {
+  margin: var(--space-sm) 0;
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius);
+  background-color: var(--mint);
+}
+
+.fee-result strong {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 400;
+}
+
 /* 7. Form ------------------------------------------------- */
 .contact-layout {
   display: flex;
@@ -541,6 +580,7 @@ textarea {
 
 .choice {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 0.75rem;
 }
@@ -572,8 +612,41 @@ textarea {
   font-weight: 600;
 }
 
-.form-message:target {
+.form-message:target,
+.form-message.is-shown {
   display: block;
+}
+
+/* Error messages use words, a border, and color together */
+.choice .field-error {
+  flex: 1 1 100%;
+}
+
+.field-error {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--raspberry);
+  font-weight: 600;
+}
+
+[aria-invalid="true"] {
+  border-color: var(--raspberry);
+  border-width: 3px;
+}
+
+.form-errors {
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius);
+  background-color: var(--raspberry);
+  color: var(--blush);
+  font-weight: 600;
+}
+
+.draft-note {
+  margin: 0 0 var(--space-md);
+  padding: var(--space-sm) var(--space-md);
+  border: 2px solid var(--mint);
+  border-radius: var(--radius);
 }
 
 /* 8. Footer ----------------------------------------------- */

@@ -46,8 +46,12 @@
       <section class="contact-form">
         <h2>Volunteer and Foster Interest Form</h2>
         <p>Fields marked "required" must be completed.</p>
-        <p class="form-message" id="form-received" role="status">Thank you! Your form is complete. This is a practice site, so your answers were not sent to a real rescue.</p>
-        <form action="contact.html#form-received" method="get">
+        <p class="form-message" id="form-received" role="status" tabindex="-1">Thank you! Your form is complete. This is a practice site, so your answers were not sent to a real rescue.</p>
+        <div class="draft-note" id="draft-note" hidden>
+          <p id="draft-text" role="status"></p>
+          <button class="button" type="button" id="clear-draft">Clear saved answers</button>
+        </div>
+        <form id="interest-form" action="contact.html#form-received" method="get">
           <fieldset>
             <legend>Your Contact Information</legend>
             <p>
@@ -137,6 +141,7 @@
             </p>
           </fieldset>
 
+          <p class="form-errors" id="form-errors" role="alert" hidden></p>
           <p>
             <button class="button" type="submit">Submit Interest Form</button>
           </p>
@@ -181,5 +186,6 @@
     <p>Phone: <a href="tel:+16125550142">(612) 555-0142</a> | Email: <a href="mailto:info@tcanimalrescue.org">info@tcanimalrescue.org</a></p>
     <p><small>&copy; 2026 Twin Cities Animal Rescue. A 501(c)(3) nonprofit organization.</small></p>
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>

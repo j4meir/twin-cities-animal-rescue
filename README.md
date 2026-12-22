@@ -2,7 +2,7 @@
 
 A four-page website for Twin Cities Animal Rescue, a nonprofit that finds homes for dogs, cats, and small animals in the Minneapolis and Saint Paul area.
 
-Created this site for Client C. It is built with HTML and one external CSS file, with no JavaScript.
+Created this site for Client C. It is built with HTML, one external CSS file, and one external JavaScript file.
 
 **Live site:** https://j4meir.github.io/twin-cities-animal-rescue/
 
@@ -37,6 +37,16 @@ Keep all the files in the same folder. The pages link to each other and to the i
 - A form with labels, grouped fields, and built-in browser validation
 - Alt text on every image, and navigation that marks the current page
 - Page descriptions and link preview tags
+
+## JavaScript features
+
+All interactive code is in [`script.js`](script.js).
+
+- **Adoption fee estimator** on `services.html`: visitors pick a pet and a number to see a fee range, then carry that choice to the contact form
+- **Form messages** on `contact.html`: each problem is explained in words next to its field
+- **Saved answers:** `localStorage` keeps the last fee estimate and unfinished form answers. Name, email, phone, and ZIP code are never saved, and the rest is cleared when the form is submitted
+
+The pages still work with JavaScript turned off.
 
 ## Design
 
