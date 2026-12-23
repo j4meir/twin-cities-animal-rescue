@@ -43,8 +43,10 @@ function clearSaved(key) {
 const estimator = document.querySelector("#fee-estimator");
 
 if (estimator) {
-  const petType = estimator.elements["pet-type"];
-  const petCount = estimator.elements["pet-count"];
+  // The field names match the query string sent to contact.html, so the
+  // form also works with JavaScript turned off
+  const petType = estimator.elements["pet"];
+  const petCount = estimator.elements["count"];
   const result = document.querySelector("#fee-result");
   const nextStep = document.querySelector("#fee-next");
 
@@ -93,7 +95,6 @@ if (estimator) {
       estimator.reset();
     }
   }
-  estimator.hidden = false;
 }
 
 /* 3. Interest form ---------------------------------------- */
